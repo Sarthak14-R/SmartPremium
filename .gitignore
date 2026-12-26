@@ -1,0 +1,8 @@
+# Data is too large for GitHub - download it from the dataset link instead
+*.csv
+# MLflow experiment logs
+mlflow.db
+mlruns/
+# Python / notebook clutter
+__pycache__/
+.ipynb_checkpoints/
